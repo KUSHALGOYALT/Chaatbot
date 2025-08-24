@@ -1,0 +1,6 @@
+Django>=5.0
+djangorestframework
+django-cors-headers
+PyMuPDF
+openai>=1.0.0
+requests
